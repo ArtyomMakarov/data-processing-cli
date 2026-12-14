@@ -1,0 +1,30 @@
+{
+  "name": "data-processing-cli",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "data",
+    "processing",
+    "cli"
+  ],
+  "homepage": "https://github.com/ArtyomMakarov/data-processing-cli#readme",
+  "bugs": {
+    "url": "https://github.com/ArtyomMakarov/data-processing-cli/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArtyomMakarov/data-processing-cli.git"
+  },
+  "license": "ISC",
+  "author": "ArtyomMakarov",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.10.2"
+  }
+}
